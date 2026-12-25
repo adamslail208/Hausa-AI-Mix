@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36835291/README.md)
 # HausaMix
 
 **Can a computer understand the way we mix Hausa and English?**
@@ -26,4 +27,4 @@ On one test of 30 sentences, the model scored 63.3%. I trust the repeated tests 
 ## How I learned
 Though I have worked on machine learning in Python before, this one sounded different to me. Working with Hausa mixed with English raised questions I wanted to understand, so I started learning about it from different sources, including my teacher and AI.
 This is my first work in this type of machine learning. I am trying things, comparing results and asking why some ways work better than others. I don't have all the answers yet, but I see this as a good starting point, and I am curious to learn more.
-Claude, an AI assistant by Anthropic, reviewed the project, suggested reading small pieces of words, check `src/compare.py`, corrected some spelling erros.
+Claude, an AI assistant by Anthropic, reviewed the project, suggested reading small pieces of words, check `src/compare.py`, corrected some spelling errors.
