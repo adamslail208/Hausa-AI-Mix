@@ -1,0 +1,25 @@
+Accuracy: 0.633
+
+              precision    recall  f1-score   support
+
+   education       0.60      0.60      0.60         5
+     finance       0.62      1.00      0.77         5
+     general       0.57      0.80      0.67         5
+  healthcare       0.50      0.40      0.44         5
+    shopping       0.50      0.20      0.29         5
+   transport       1.00      0.80      0.89         5
+
+    accuracy                           0.63        30
+   macro avg       0.63      0.63      0.61        30
+weighted avg       0.63      0.63      0.61        30
+
+Confusion matrix labels:
+education, finance, general, healthcare, shopping, transport
+
+Confusion matrix:
+[[3 0 0 1 1 0]
+ [0 5 0 0 0 0]
+ [0 0 4 1 0 0]
+ [1 1 1 2 0 0]
+ [0 2 2 0 1 0]
+ [1 0 0 0 0 4]]

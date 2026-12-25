@@ -1,0 +1,7 @@
+Mean accuracy (and standard deviation) over 50 test folds.
+Models are trained on standard spelling.
+
+word features, tested on standard spelling: 0.495 (0.093)
+word features, tested on plain spelling:    0.503 (0.091)
+character features, tested on standard spelling: 0.621 (0.094)
+character features, tested on plain spelling:    0.595 (0.095)
